@@ -1,0 +1,197 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velora Blooms | WhatsApp Order Builder</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="navbar">
+      <div class="logo">Velora Blooms</div>
+
+      <ul class="nav-links">
+        <li><a href="#bouquets">Bouquets</a></li>
+        <li><a href="#order">Order</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Handmade floral pieces</p>
+        <h1>Elegant Pipe Cleaner Bouquets</h1>
+        <p>
+          Choose your bouquet, customize your add-ons, and place your order
+          directly through WhatsApp.
+        </p>
+        <a href="#order" class="hero-button">Start Your Order</a>
+      </div>
+    </section>
+  </header>
+
+  <main>
+
+    <section id="bouquets" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Our collection</p>
+        <h2>Featured Bouquets</h2>
+      </div>
+
+      <div class="product-grid">
+
+        <article class="product-card">
+          <div class="product-image placeholder-one"></div>
+          <h3>Crimson Lily Bouquet</h3>
+          <p>Dark red lilies with soft fillers and a romantic finish.</p>
+          <span class="price">Rs. 1,800</span>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image placeholder-two"></div>
+          <h3>Ivory Spider Lily Bouquet</h3>
+          <p>White spider lilies with delicate baby’s breath accents.</p>
+          <span class="price">Rs. 2,000</span>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image placeholder-three"></div>
+          <h3>Amber Gerbera Bouquet</h3>
+          <p>Warm dark orange gerberas with fern-style fillers.</p>
+          <span class="price">Rs. 1,600</span>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="order" class="section order-section">
+      <div class="section-heading">
+        <p class="eyebrow">Order builder</p>
+        <h2>Place Your WhatsApp Order</h2>
+      </div>
+
+      <div class="order-layout">
+
+        <form id="orderForm" class="order-form">
+
+          <label for="customerName">Your Name</label>
+          <input
+            type="text"
+            id="customerName"
+            placeholder="Enter your name"
+            required
+          />
+
+          <label for="bouquet">Choose Bouquet</label>
+          <select id="bouquet" required>
+            <option value="">Select a bouquet</option>
+            <option value="Crimson Lily Bouquet" data-price="1800">
+              Crimson Lily Bouquet - Rs. 1,800
+            </option>
+            <option value="Ivory Spider Lily Bouquet" data-price="2000">
+              Ivory Spider Lily Bouquet - Rs. 2,000
+            </option>
+            <option value="Amber Gerbera Bouquet" data-price="1600">
+              Amber Gerbera Bouquet - Rs. 1,600
+            </option>
+          </select>
+
+          <label for="quantity">Quantity</label>
+          <input
+            type="number"
+            id="quantity"
+            value="1"
+            min="1"
+            required
+          />
+
+          <fieldset>
+            <legend>Add-ons</legend>
+
+            <label class="checkbox-label">
+              <input id= "babysBreath" type="checkbox" value="Baby’s breath" data-price="250" />
+              Baby’s breath - Rs. 250
+            </label>
+
+            <label class="checkbox-label">
+              <input id="fernFillers" type="checkbox" value="Fern fillers" data-price="200" />
+              Fern fillers - Rs. 200
+            </label>
+
+            <label class="checkbox-label">
+              <input id="giftWrapping" type="checkbox" value="Gift wrapping" data-price="300" />
+              Gift wrapping - Rs. 300
+            </label>
+
+            <label class="checkbox-label">
+              <input id="customNoteCard" type="checkbox" value="Custom note card" data-price="150" />
+              Custom note card - Rs. 150
+            </label>
+          </fieldset>
+
+          <label for="delivery">Delivery Option</label>
+          <select id="delivery" required>
+            <option value="">Select an option</option>
+            <option value="Pickup">Pickup</option>
+            <option value="Delivery">Delivery</option>
+          </select>
+
+          <label for="orderDate">Preferred Date</label>
+          <input type="date" id="orderDate" />
+
+          <label for="note">Special Note</label>
+          <textarea
+            id="note"
+            rows="5"
+            placeholder="Example: Please make it ready by Friday evening."
+          ></textarea>
+
+          <button type="submit" class="order-button">
+            Order on WhatsApp
+          </button>
+
+          <button type="button" id="resetButton" class="secondary-button">
+            Reset Order
+          </button>
+
+        </form>
+
+        <aside class="order-preview">
+          <h3>Order Preview</h3>
+
+          <div id="previewBox" class="preview-box">
+            Your order preview will appear here.
+          </div>
+
+          <div class="total-box">
+            <span>Estimated Total</span>
+            <strong id="totalPrice">Rs. 0</strong>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="section-heading">
+        <p class="eyebrow">Contact</p>
+        <h2>Need a Custom Bouquet?</h2>
+        <p>
+          Message us on WhatsApp for custom colors, special arrangements,
+          or bulk orders.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Velora Blooms. Handmade with care.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
