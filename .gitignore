@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Dependencies, if added later
+node_modules/
+
+# Environment variables, if added later
+.env
